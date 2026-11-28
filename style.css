@@ -67,6 +67,10 @@ header p{
     flex: 1;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
 }
+.card h3 {
+    color: #64748B;
+    margin-bottom: 15px;
+}
 .card p {
     font-size: 30px;
     font-weight: bold;
@@ -138,6 +142,25 @@ td {
 th {
     background-color: #F8FAFC;
     color: #475569;
+}
+
+@media (max-width:768px){
+
+  .sidebar {
+        width: 180px;
+    }
+    .main-content {
+        padding: 20px;
+    }
+
+    #employeeForm {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard {
+        flex-direction: column;
+    }
+
 }
 
 
